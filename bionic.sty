@@ -1,0 +1,14 @@
+\ProvidesPackage{bionic}
+\RequirePackage{luacode}
+\RequirePackage{luaotfload}
+
+\begin{luacode*}
+
+local bionic = require("bionic-reader")
+
+luatexbase.add_to_callback("pre_linebreak_filter", bionic.bionic_reader, "bionic_pre_linebreak_filter")
+  
+\end{luacode*}
+
+
+\endinput
